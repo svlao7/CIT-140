@@ -6,7 +6,7 @@ Sean Abaniel
 Report T-330B-5F9A-7F6D-V2
 Sent to host · 12/14/2026, 4:41:58 PM PT
 Check-in · 12/14/2026, 11:59:57 AM PT
-Standard worksheets complete · 0 of 3
+GithubLink: https://github.com/svlao7/CIT-140
 
 ━━━━━━━━━━━━━━━━━━━━
 1. Artificial Intelligence and Emerging Technologies
