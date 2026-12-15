@@ -1,0 +1,132 @@
+CIT 140 Final Alternative
+Monday, December 14, 2026 · Room B217
+Dr. Malik Stalbert
+
+Sean Abaniel
+Report T-330B-5F9A-7F6D-V2
+Sent to host · 12/14/2026, 4:41:58 PM PT
+Check-in · 12/14/2026, 11:59:57 AM PT
+Standard worksheets complete · 0 of 3
+
+━━━━━━━━━━━━━━━━━━━━
+1. Artificial Intelligence and Emerging Technologies
+
+MY NOTES
+—
+
+WORKSHEET
+What everyday task would you like help with?
+—
+
+If you could hand one part of that task to AI, which part would you choose? What would you check yourself?
+—
+
+Imagine the tool gives you a convincing wrong answer. How could you catch it before anyone relies on it?
+—
+
+THE CREATOR SHEET
+Where are you starting?
+Play Billiards
+
+What do you want to create, and for whom?
+I want to improve in it. I want to create some accurate and consistent shots that I can replicate for many times. To teach myself how to apply the mindset of a team member in this game.
+
+What will you see if it works?
+I can show consistency in hitting the pool stick. I can replicate the shots and tricks that I can do at a billiard table
+
+Who belongs on your team? Give each person a job.
+Youtube videos, my pool stick, billiards table and my mindset.
+
+What will you delegate to AI?
+I can delegate to AI the videos or to do research on how to be better in it. Use the steps it provides to help me get better
+
+What tools will you use? What decision stays yours?
+My pool stick and the Billiards table are my tools
+
+Media · What needs to be made?
+Hitting the correct angle in doing spins. Also how to use the spins to further benefit me in the game
+
+Marketing · How will the right people find it?
+I could invite my friend to play pool
+
+Utilities · What repeated work could a tool handle?
+I should be the one to do the repeated work which is consistently hitting the right way
+
+Maintenance · How will you know when to update it?
+Make a written log on how I was doing in my shots
+
+Where will you keep the files? What will you document?
+I will put my file in my notes app with a separate label
+
+What will you try first, with whom and by when?
+I will try it later today but I will first build the story
+
+What did the tool or partner suggest?
+Assumptions: You track drills, videos, and notes on a computer; "team member mindset" means coaching yourself with clear rules and accountability.
+
+1. By Shot Type
+
+shots_straight-pot_log.md
+
+shots_bank-rail_clips.mp4
+
+shots_trick-draw_notes.md
+
+2. By Session & Goal
+
+2026-12-14_consistency-drill_notes.md
+
+2026-12-14_team-mindset_checklist.md
+
+2026-12-15_shot-replication_video.mp4
+
+Low-Cost Test: Film 20 straight-shot attempts on your phone; count how many hit a taped pocket marker cleanly, then repeat tomorrow to measure consistency.
+
+What did you reject or change? How will you check the revision?
+I will add more details in the notes
+
+WHAT DID YOU ACTUALLY SEE?
+Which line could you defend with a frame?
+—
+
+Write a different interpretation that still fits the same image.
+—
+
+
+━━━━━━━━━━━━━━━━━━━━
+2. The Legend of the Gatekeeper: A Study in Awesomeness
+
+MY NOTES
+—
+
+WORKSHEET
+Which moment in Dr. Stalbert’s story stayed with you? What did he choose to do in that moment?
+—
+
+Think of something you’d love to create. What would make someone look at it and say, “That’s awesome”?
+—
+
+What could you make or try this week? Who would you show first, and what would you ask them?
+—
+
+
+━━━━━━━━━━━━━━━━━━━━
+3. Systems Analysis and Design
+
+MY NOTES
+—
+
+WORKSHEET
+Pick a familiar process, like checking in today. Who uses it, and what are they trying to get done?
+—
+
+Walk through the steps in order. Where could someone get stuck?
+—
+
+Change one step. What would you watch for the next time someone tries it to see if your change helped?
+—
+
+ROOM MOOD
+No feedback recorded.
+
+The report number identifies the check-in. Confirm class identity separately. Follow the instructor’s submission instructions.
