@@ -1,0 +1,19 @@
+Where does the first request enter your design, and who checks that staff are ready?
+------------------------------------------------------------------------------------
+The first request enters at route step 1 of my design, when the requester gives the paper slip to the desk clerk. I propose that the desk clerk checks the materials are ready, the East Records keeper confirms they know how to acknowledge or return a slip, and Iona reviews the trial plan before it starts.
+
+What do the desk clerk, runner and keeper do with an ordinary request and one with an unknown shelf code?
+------------------------------------------------------------------------------------
+For an ordinary request, the desk clerk records it, checks it, marks it Ready and prepares the slip, the runner delivers it, and the keeper acknowledges it with a name and time. For an unknown shelf code, the desk clerk marks it Awaiting clarification and asks the requester for the correct details, so the runner and keeper do not receive it until it passes both checks.
+
+When the shelf code changes, how can staff find both the original entry and the correction?
+------------------------------------------------------------------------------------
+Staff can find both entries in the Desk Register under the same Request ID, Q-242. The original entry keeps CK-099 and the blank destination, while the added correction shows CK-042 and East Records, who supplied and recorded it, when and why.
+
+What problem would make staff pause, and what should they check before continuing?
+--------------------------------------------------------------------------------
+Staff should pause if a request marked Ready has missing or mismatched details, or if the keeper returns it with a problem. Before continuing, they should compare the Request ID, reference, destination and status against the slip, register and directory, then run both checks again. I propose that the desk clerk leads the pause and tells Iona.
+
+Based on one of your test findings, what do you recommend to Iona, and who decides what happens next?
+----------------------------------------------------------------------------------------------------
+My paper test found that the written route skipped the directory check when a field was missing, so I fixed it and checked it again. I recommend that Iona and the service team review the design further and run a small paper trial before any handover. Iona reviews the recommendation, and the Archive Council decides what happens next.
